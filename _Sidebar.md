@@ -1,0 +1,5 @@
+1. [Home](https://github.com/kncsolutions/DhelmScreener-Demo/wiki)
+2. [How to install](https://github.com/kncsolutions/DhelmScreener-Demo/wiki/How-to-install)
+3. [Initial setup to use the demo.](https://github.com/kncsolutions/DhelmScreener-Demo/wiki/Initial-setup-to-use-the-demo.)
+4. [How to use DhelmScreener](https://github.com/kncsolutions/DhelmScreener-Demo/wiki/How-to-use-DhelmScreener)
+5. [Final remarks](https://github.com/kncsolutions/DhelmScreener-Demo/wiki/Final-remarks)
