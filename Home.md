@@ -9,4 +9,5 @@ DhelmScreener is a desktop application  which is both a stock screener and as we
 
 
 This demo version is only for evaluation purpose.
-To use this demo the user must have kite api access which he/she can get from Zerodha.
+To use this demo the user must have kite api access which he/she can get from Zerodha.<br/>
+**NB:**We provide no data feed or trading APIs. For that you have to plug your own Kite developer credentials.
